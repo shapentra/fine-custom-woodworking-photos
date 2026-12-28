@@ -1,3 +1,3 @@
 # Fine Custom Woodworking photos
 
-Photos and gallery script for finecustomwoodworking.ca. All furniture and photos by Fine Custom Woodworking.
+Photos for finecustomwoodworking.ca, and the gallery page code (gallery-block.txt). All furniture and photos by Fine Custom Woodworking.
