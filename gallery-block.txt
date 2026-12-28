@@ -26,6 +26,7 @@
 @media(max-width:640px){#fcw .cats{grid-template-columns:1fr 1fr;gap:8px}#fcw .cats span{padding:8px 10px}#fcw .cats img{aspect-ratio:1}#fcw .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#fcw .th b{margin:2px 3px 3px}}
 @media(prefers-reduced-motion:reduce){#fcw *{transition:none!important}}
 #page,#page>article,#page section:has(#fcw),#page section:has(#fcw) .section-background{background:#12100e!important}
+#page .fluid-engine:has(#fcw){display:block!important;padding:20px 4vw 70px!important}#page .fe-block:has(#fcw),#page .fe-block:has(#fcw) .sqs-block,#page .fe-block:has(#fcw) .sqs-block-content{width:100%!important;height:auto!important;max-width:none!important;padding:0!important;overflow:visible!important;transform:none!important}
 #fcw .cat{display:none}#fcw .cat:target,#fcw .cat:has(:target){display:block}#fcw:has(.cat :target) .home,#fcw:has(.cat:target) .home{display:none}
 #fcw .v{display:none}#fcw .v:target{display:grid}html:has(#fcw .v:target){overflow:hidden}body:has(#fcw .v:target) #header{visibility:hidden}
 #fcw a{color:inherit;background-image:none}#fcw .th{text-decoration:none}#fcw .btn,#fcw .x{text-decoration:none;text-align:center}#fcw .x{color:#1b1917}#fcw .v .btn:hover{color:#1b1917}#fcw .ask{margin:0;background:none;padding:0;font-size:18px}
