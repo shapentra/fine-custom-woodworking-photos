@@ -1,0 +1,273 @@
+
+#header,#header .header-announcement-bar-wrapper{background:#12100e!important}#header .section-border,#header .section-background{background:#12100e!important}
+#header .header-title a,#header .header-nav a,#header .header-nav-folder-title{color:#f3ece2!important}#header .icon svg,#header .header-actions svg{fill:#f3ece2!important;stroke:#f3ece2!important}#header .burger-inner div{background:#f3ece2!important}#header .header-nav-folder-content{background:#12100e!important}
+#fcw{font-family:var(--body-font-font-family,Garamond),Garamond,Georgia,serif;color:#f3ece2;font-size:19px;line-height:1.55;text-align:left;max-width:1500px;margin:0 auto;min-height:70vh}
+#fcw *,#fcw .zz *{box-sizing:border-box;min-width:0}
+#fcw h1,#fcw h2,#fcw .zz h2{font-family:var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;font-weight:500;line-height:1.1;margin:0;letter-spacing:-.01em;color:#f3ece2}
+#fcw button,#fcw .zz button{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;cursor:pointer;text-align:inherit}
+#fcw :focus-visible,#fcw .zz :focus-visible{outline:3px solid #c98f4e;outline-offset:2px}#fcw .zz[hidden],#fcw .zz [hidden]{display:none!important}#fcw img,#fcw .zz img{display:block;max-width:100%}
+#fcw .trail{display:flex;flex-wrap:wrap;gap:0 10px;color:#b9ada0;font-size:17px;line-height:44px}#fcw .trail a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+#fcw h1{font-size:clamp(38px,4.6vw,60px)}#fcw .lead{margin:8px 0 26px;color:#b9ada0;max-width:62ch;font-size:19px}
+#fcw .cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#fcw .cats a{position:relative;text-decoration:none;overflow:hidden;background:#221e1a;display:block}
+#fcw .cats img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}#fcw .cats a:hover img{transform:scale(1.04)}
+#fcw .cats span{position:absolute;inset:auto 0 0;padding:10px 14px;background:#000b;font:600 clamp(21px,2vw,28px)/1.15 var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;color:#fff}#fcw .cats small{display:block;font:16px/1.4 var(--body-font-font-family,Garamond),Garamond,Georgia,serif;color:#ddd0c0}
+
+#page,#page>article,#page section:has(#fcw),#page section:has(#fcw) .section-background{background:#12100e!important}
+#page .fluid-engine:has(#fcw){display:block!important;padding:20px 4vw 70px!important}#page .fe-block:has(#fcw),#page .fe-block:has(#fcw) .sqs-block,#page .fe-block:has(#fcw) .sqs-block-content{width:100%!important;height:auto!important;max-width:none!important;padding:0!important;overflow:visible!important;transform:none!important}
+#page section:has(#fcw details[open]),#page section:has(#fcw details[open]) *{z-index:auto}#page section:has(#fcw details[open]){z-index:9999!important}
+#fcw a{color:inherit;background-image:none}
+#fcw .cats i{display:block;width:100%;aspect-ratio:4/3;background:center/cover;transition:transform .5s}#fcw .cats a:hover i{transform:scale(1.04)}
+#fcw section{display:none;padding:0;min-height:0;scroll-margin-top:120px}#fcw section:target,#fcw section:has(:target){display:block}#fcw:has(section:target) .home,#fcw:has(section :target) .home{display:none}
+#fcw .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:6px}
+#fcw details{margin:0;padding:0;border:0;aspect-ratio:1;min-width:0}
+#fcw summary{display:block;list-style:none;cursor:pointer;position:relative;width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#221e1a}#fcw summary::-webkit-details-marker{display:none}#fcw summary::marker{content:""}
+#fcw summary::before{content:"";position:absolute;inset:0;background:var(--t) center/cover no-repeat;transition:transform .4s}#fcw summary:hover::before{transform:scale(1.06)}
+#fcw summary b{position:absolute;inset:auto 0 0;padding:3px 4px 0;border-bottom:4px solid transparent;background:#000b;color:#fff;font-size:13px;font-weight:400;line-height:1.15;text-align:center;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+html:has(#fcw details[open]){overflow:hidden}body:has(#fcw details[open]) #header{visibility:hidden}
+#fcw details[open]{position:fixed;inset:0;z-index:99999!important;aspect-ratio:auto;overflow-y:auto;overscroll-behavior:contain;background:#0b0a09;padding:0 max(20px,calc(50vw - 380px)) 110px;font-size:20px;line-height:1.5}
+#fcw details[open]>summary{height:auto;background:none;overflow:visible;padding:74vh 0 0;padding-top:74dvh;cursor:zoom-out}
+#fcw details[open]>summary::before{inset:0 auto auto calc(min(-20px,380px - 50vw));width:100vw;height:72vh;height:72dvh;background:var(--b) center/contain no-repeat,#0b0a09;transform:none;transition:none}
+#fcw details[open]>summary b{position:static;display:block;background:none;border:0;padding:0 0 8px;text-align:left;font:500 clamp(30px,3vw,40px)/1.15 var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;color:#f3ece2}
+#fcw details[open]>summary::after{content:"Close";position:fixed;top:14px;right:16px;z-index:3;background:#e8cfb1;color:#1b1917;font:600 20px/46px var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;padding:0 18px}
+#fcw details[open]::after{content:"Piece No. " attr(id);display:block;margin-top:8px;color:#b9ada0;font-size:17px}
+#fcw details[open]+details,#fcw details:has(+details[open]){aspect-ratio:1}
+#fcw details[open]+details>summary,#fcw details:has(+details[open])>summary{position:fixed;z-index:100002!important;bottom:16px;left:calc(50vw + 6px);width:min(44vw,240px);height:50px;background:#221e1a;border:1px solid #f3ece2}
+#fcw details:has(+details[open])>summary{left:auto;right:calc(50vw + 6px)}
+#fcw details[open]+details>summary::before,#fcw details:has(+details[open])>summary::before{content:"Next";background:none;transform:none;font:600 20px/48px var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;text-align:center;color:#f3ece2}#fcw details:has(+details[open])>summary::before{content:"Previous"}
+#fcw details[open]+details>summary b,#fcw details:has(+details[open])>summary b{clip-path:inset(50%);font-size:1px}
+#fcw :is(details[open]+details,details:has(+details[open]))>summary:hover{background:#4a3f34}
+#fcw .ask{margin:26px 0 0;color:#b9ada0;font-size:19px}#fcw .ask a{color:#f3ece2;display:inline-block;padding:6px 0}
+@media(max-width:640px){#fcw .cats{grid-template-columns:1fr 1fr;gap:8px}#fcw .cats span{padding:8px 10px}#fcw .cats i{aspect-ratio:1}#fcw .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#fcw details[open]>summary{padding-top:64vh;padding-top:64dvh}#fcw details[open]>summary::before{height:62vh;height:62dvh}}
+#fcw details[open]{overflow-x:hidden}
+#header a,#header button,#header span{color:#f3ece2!important}
+#header [class*="background"],#header [class*="gradient"],#header [class*="-bg"],#header :where(div:empty){background:#12100e!important}
+#header::before,#header::after,#header *::before,#header *::after{background-image:none!important}
+#header{background-image:none!important;box-shadow:none!important}
+#page section:has(#fcw) [class*="background"],#page section:has(#fcw) :where(div:empty){background:#12100e!important}#page section:has(#fcw) [class*="section-background"] *{display:none!important}
+#page section:has(#fcw)::before,#page section:has(#fcw)::after,#page section:has(#fcw) [class*="section-"]::before,#page section:has(#fcw) [class*="section-"]::after,#page section:has(#fcw) .content-wrapper::before,#page::before,#page>article::before,#page>article::after{display:none!important}
+@media(prefers-reduced-motion:reduce){#fcw *,#fcw ::before{transition:none!important}}
+#fcw .cats .c0{background-image:url(cover/cover-0.jpg)}#fcw .cats .c1{background-image:url(cover/cover-1.jpg)}#fcw .cats .c2{background-image:url(cover/cover-2.jpg)}#fcw .cats .c3{background-image:url(cover/cover-3.jpg)}#fcw .cats .c4{background-image:url(cover/cover-4.jpg)}#fcw .cats .c5{background-image:url(cover/cover-5.jpg)}
+#fcw [id="22"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/22.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/22.jpg)}
+#fcw [id="279"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/279.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/279.jpg)}
+#fcw [id="6"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/6.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/6.jpg)}
+#fcw [id="24"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/24.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/24.jpg)}
+#fcw [id="278"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/278.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/278.jpg)}
+#fcw [id="103"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/103.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/103.jpg)}
+#fcw [id="36"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/36.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/36.jpg)}
+#fcw [id="7"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/7.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/7.jpg)}
+#fcw [id="63"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/63.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/63.jpg)}
+#fcw [id="3"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/3.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/3.jpg)}
+#fcw [id="13"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/13.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/13.jpg)}
+#fcw [id="78"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/78.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/78.jpg)}
+#fcw [id="54"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/54.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/54.jpg)}
+#fcw [id="84"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/84.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/84.jpg)}
+#fcw [id="2"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/2.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/2.jpg)}
+#fcw [id="88"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/88.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/88.jpg)}
+#fcw [id="280"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/280.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/280.jpg)}
+#fcw [id="19"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/19.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/19.jpg)}
+#fcw [id="5"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/5.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/5.jpg)}
+#fcw [id="39"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/39.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/39.jpg)}
+#fcw [id="75"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/75.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/75.jpg)}
+#fcw [id="21"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/21.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/21.jpg)}
+#fcw [id="31"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/31.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/31.jpg)}
+#fcw [id="32"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/32.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/32.jpg)}
+#fcw [id="33"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/33.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/33.jpg)}
+#fcw [id="37"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/37.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/37.jpg)}
+#fcw [id="44"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/44.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/44.jpg)}
+#fcw [id="48"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/48.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/48.jpg)}
+#fcw [id="51"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/51.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/51.jpg)}
+#fcw [id="77"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/77.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/77.jpg)}
+#fcw [id="80"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/80.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/80.jpg)}
+#fcw [id="86"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/86.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/86.jpg)}
+#fcw [id="91"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/91.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/91.jpg)}
+#fcw [id="100"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/100.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/100.jpg)}
+#fcw [id="105"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/105.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/105.jpg)}
+#fcw [id="35"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/35.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/35.jpg)}
+#fcw [id="94"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/94.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/94.jpg)}
+#fcw [id="267"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/267.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/267.jpg)}
+#fcw [id="266"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/266.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/266.jpg)}
+#fcw [id="290"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/290.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/290.jpg)}
+#fcw [id="295"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/295.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/295.jpg)}
+#fcw [id="47"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/47.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/47.jpg)}
+#fcw [id="70"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/70.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/70.jpg)}
+#fcw [id="71"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/71.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/71.jpg)}
+#fcw [id="83"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/83.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/83.jpg)}
+#fcw [id="92"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/92.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/92.jpg)}
+#fcw [id="93"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/93.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/93.jpg)}
+#fcw [id="95"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/95.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/95.jpg)}
+#fcw [id="27"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/27.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/27.jpg)}
+#fcw [id="29"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/29.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/29.jpg)}
+#fcw [id="81"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/81.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/81.jpg)}
+#fcw [id="268"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/268.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/268.jpg)}
+#fcw [id="10"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/10.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/10.jpg)}
+#fcw [id="9"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/9.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/9.jpg)}
+#fcw [id="62"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/62.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/62.jpg)}
+#fcw [id="72"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/72.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/72.jpg)}
+#fcw [id="43"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/43.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/43.jpg)}
+#fcw [id="186"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/186.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/186.jpg)}
+#fcw [id="187"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/187.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/187.jpg)}
+#fcw [id="188"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/188.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/188.jpg)}
+#fcw [id="189"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/189.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/189.jpg)}
+#fcw [id="191"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/191.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/191.jpg)}
+#fcw [id="192"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/192.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/192.jpg)}
+#fcw [id="193"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/193.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/193.jpg)}
+#fcw [id="195"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/195.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/195.jpg)}
+#fcw [id="196"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/196.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/196.jpg)}
+#fcw [id="197"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/197.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/197.jpg)}
+#fcw [id="4"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/4.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/4.jpg)}
+#fcw [id="12"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/12.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/12.jpg)}
+#fcw [id="14"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/14.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/14.jpg)}
+#fcw [id="17"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/17.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/17.jpg)}
+#fcw [id="18"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/18.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/18.jpg)}
+#fcw [id="20"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/20.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/20.jpg)}
+#fcw [id="23"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/23.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/23.jpg)}
+#fcw [id="25"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/25.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/25.jpg)}
+#fcw [id="26"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/26.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/26.jpg)}
+#fcw [id="45"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/45.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/45.jpg)}
+#fcw [id="46"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/46.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/46.jpg)}
+#fcw [id="49"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/49.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/49.jpg)}
+#fcw [id="50"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/50.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/50.jpg)}
+#fcw [id="61"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/61.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/61.jpg)}
+#fcw [id="85"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/85.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/85.jpg)}
+#fcw [id="87"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/87.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/87.jpg)}
+#fcw [id="89"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/89.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/89.jpg)}
+#fcw [id="8"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/8.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/8.jpg)}
+#fcw [id="30"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/30.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/30.jpg)}
+#fcw [id="56"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/56.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/56.jpg)}
+#fcw [id="59"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/59.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/59.jpg)}
+#fcw [id="67"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/67.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/67.jpg)}
+#fcw [id="82"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/82.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/82.jpg)}
+#fcw [id="98"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/98.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/98.jpg)}
+#fcw [id="28"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/28.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/28.jpg)}
+#fcw [id="55"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/55.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/55.jpg)}
+#fcw [id="68"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/68.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/68.jpg)}
+#fcw [id="79"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/79.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/79.jpg)}
+#fcw [id="73"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/73.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/73.jpg)}
+#fcw [id="15"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/15.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/15.jpg)}
+#fcw [id="11"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/11.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/11.jpg)}
+#fcw [id="40"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/40.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/40.jpg)}
+#fcw [id="42"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/42.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/42.jpg)}
+#fcw [id="53"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/53.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/53.jpg)}
+#fcw [id="57"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/57.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/57.jpg)}
+#fcw [id="60"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/60.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/60.jpg)}
+#fcw [id="64"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/64.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/64.jpg)}
+#fcw [id="65"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/65.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/65.jpg)}
+#fcw [id="76"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/76.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/76.jpg)}
+#fcw [id="97"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/97.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/97.jpg)}
+#fcw [id="99"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/99.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/99.jpg)}
+#fcw [id="58"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/58.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/58.jpg)}
+#fcw [id="286"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/286.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/286.jpg)}
+#fcw [id="106"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/106.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/106.jpg)}
+#fcw [id="107"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/107.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/107.jpg)}
+#fcw [id="110"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/110.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/110.jpg)}
+#fcw [id="270"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/270.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/270.jpg)}
+#fcw [id="111"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/111.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/111.jpg)}
+#fcw [id="112"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/112.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/112.jpg)}
+#fcw [id="116"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/116.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/116.jpg)}
+#fcw [id="117"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/117.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/117.jpg)}
+#fcw [id="118"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/118.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/118.jpg)}
+#fcw [id="119"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/119.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/119.jpg)}
+#fcw [id="120"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/120.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/120.jpg)}
+#fcw [id="121"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/121.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/121.jpg)}
+#fcw [id="128"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/128.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/128.jpg)}
+#fcw [id="129"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/129.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/129.jpg)}
+#fcw [id="288"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/288.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/288.jpg)}
+#fcw [id="108"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/108.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/108.jpg)}
+#fcw [id="289"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/289.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/289.jpg)}
+#fcw [id="113"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/113.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/113.jpg)}
+#fcw [id="124"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/124.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/124.jpg)}
+#fcw [id="109"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/109.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/109.jpg)}
+#fcw [id="123"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/123.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/123.jpg)}
+#fcw [id="115"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/115.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/115.jpg)}
+#fcw [id="282"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/282.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/282.jpg)}
+#fcw [id="133"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/133.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/133.jpg)}
+#fcw [id="143"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/143.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/143.jpg)}
+#fcw [id="141"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/141.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/141.jpg)}
+#fcw [id="150"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/150.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/150.jpg)}
+#fcw [id="151"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/151.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/151.jpg)}
+#fcw [id="132"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/132.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/132.jpg)}
+#fcw [id="130"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/130.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/130.jpg)}
+#fcw [id="135"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/135.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/135.jpg)}
+#fcw [id="136"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/136.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/136.jpg)}
+#fcw [id="138"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/138.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/138.jpg)}
+#fcw [id="139"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/139.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/139.jpg)}
+#fcw [id="146"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/146.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/146.jpg)}
+#fcw [id="152"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/152.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/152.jpg)}
+#fcw [id="140"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/140.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/140.jpg)}
+#fcw [id="147"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/147.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/147.jpg)}
+#fcw [id="145"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/145.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/145.jpg)}
+#fcw [id="137"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/137.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/137.jpg)}
+#fcw [id="144"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/144.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/144.jpg)}
+#fcw [id="153"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/153.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/153.jpg)}
+#fcw [id="206"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/206.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/206.jpg)}
+#fcw [id="226"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/226.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/226.jpg)}
+#fcw [id="213"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/213.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/213.jpg)}
+#fcw [id="207"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/207.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/207.jpg)}
+#fcw [id="205"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/205.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/205.jpg)}
+#fcw [id="208"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/208.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/208.jpg)}
+#fcw [id="210"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/210.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/210.jpg)}
+#fcw [id="214"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/214.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/214.jpg)}
+#fcw [id="209"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/209.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/209.jpg)}
+#fcw [id="158"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/158.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/158.jpg)}
+#fcw [id="159"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/159.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/159.jpg)}
+#fcw [id="160"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/160.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/160.jpg)}
+#fcw [id="162"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/162.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/162.jpg)}
+#fcw [id="163"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/163.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/163.jpg)}
+#fcw [id="166"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/166.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/166.jpg)}
+#fcw [id="167"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/167.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/167.jpg)}
+#fcw [id="168"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/168.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/168.jpg)}
+#fcw [id="170"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/170.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/170.jpg)}
+#fcw [id="171"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/171.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/171.jpg)}
+#fcw [id="177"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/177.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/177.jpg)}
+#fcw [id="178"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/178.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/178.jpg)}
+#fcw [id="181"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/181.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/181.jpg)}
+#fcw [id="184"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/184.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/184.jpg)}
+#fcw [id="173"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/173.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/173.jpg)}
+#fcw [id="174"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/174.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/174.jpg)}
+#fcw [id="175"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/175.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/175.jpg)}
+#fcw [id="179"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/179.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/179.jpg)}
+#fcw [id="180"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/180.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/180.jpg)}
+#fcw [id="182"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/182.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/182.jpg)}
+#fcw [id="183"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/183.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/183.jpg)}
+#fcw [id="172"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/172.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/172.jpg)}
+#fcw [id="199"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/199.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/199.jpg)}
+#fcw [id="200"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/200.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/200.jpg)}
+#fcw [id="201"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/201.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/201.jpg)}
+#fcw [id="202"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/202.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/202.jpg)}
+#fcw [id="204"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/204.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/204.jpg)}
+#fcw [id="219"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/219.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/219.jpg)}
+#fcw [id="131"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/131.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/131.jpg)}
+#fcw [id="229"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/229.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/229.jpg)}
+#fcw [id="224"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/224.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/224.jpg)}
+#fcw [id="225"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/225.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/225.jpg)}
+#fcw [id="223"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/223.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/223.jpg)}
+#fcw [id="215"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/215.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/215.jpg)}
+#fcw [id="216"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/216.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/216.jpg)}
+#fcw [id="221"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/221.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/221.jpg)}
+#fcw [id="217"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/217.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/217.jpg)}
+#fcw [id="222"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/222.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/222.jpg)}
+#fcw [id="218"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/218.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/218.jpg)}
+#fcw [id="227"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/227.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/227.jpg)}
+#fcw [id="232"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/232.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/232.jpg)}
+#fcw [id="231"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/231.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/231.jpg)}
+#fcw [id="234"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/234.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/234.jpg)}
+#fcw [id="248"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/248.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/248.jpg)}
+#fcw [id="250"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/250.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/250.jpg)}
+#fcw [id="251"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/251.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/251.jpg)}
+#fcw [id="238"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/238.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/238.jpg)}
+#fcw [id="257"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/257.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/257.jpg)}
+#fcw [id="258"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/258.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/258.jpg)}
+#fcw [id="263"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/263.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/263.jpg)}
+#fcw [id="265"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/265.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/265.jpg)}
+#fcw [id="239"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/239.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/239.jpg)}
+#fcw [id="240"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/240.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/240.jpg)}
+#fcw [id="241"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/241.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/241.jpg)}
+#fcw [id="242"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/242.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/242.jpg)}
+#fcw [id="243"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/243.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/243.jpg)}
+#fcw [id="256"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/256.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/256.jpg)}
+#fcw [id="244"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/244.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/244.jpg)}
+#fcw [id="245"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/245.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/245.jpg)}
+#fcw [id="246"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/246.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/246.jpg)}
+#fcw [id="253"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/253.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/253.jpg)}
+#fcw [id="254"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/254.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/254.jpg)}
+#fcw [id="255"]{--t:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/th/255.jpg);--b:url(https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/img/255.jpg)}
