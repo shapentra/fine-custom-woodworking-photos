@@ -22,12 +22,12 @@
 #fcw details{margin:0;padding:0;border:0;aspect-ratio:1;min-width:0}
 #fcw summary{display:block;list-style:none;cursor:pointer;position:relative;width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#221e1a}#fcw summary::-webkit-details-marker{display:none}#fcw summary::marker{content:""}
 #fcw summary::before{content:"";position:absolute;inset:0;background:var(--t) center/cover no-repeat;transition:transform .4s}#fcw summary:hover::before{transform:scale(1.06)}
-#fcw summary b{position:absolute;inset:auto 0 0;padding:3px 4px 4px;background:#000b;color:#fff;font-size:13px;font-weight:400;line-height:1.15;text-align:center;max-height:36px;overflow:hidden}
+#fcw summary b{position:absolute;inset:auto 0 0;padding:3px 4px 0;border-bottom:4px solid transparent;background:#000b;color:#fff;font-size:13px;font-weight:400;line-height:1.15;text-align:center;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 html:has(#fcw details[open]){overflow:hidden}body:has(#fcw details[open]) #header{visibility:hidden}
 #fcw details[open]{position:fixed;inset:0;z-index:99999!important;aspect-ratio:auto;overflow-y:auto;overscroll-behavior:contain;background:#0b0a09;padding:0 max(20px,calc(50vw - 380px)) 110px;font-size:20px;line-height:1.5}
 #fcw details[open]>summary{height:auto;background:none;overflow:visible;padding:74vh 0 0;padding-top:74dvh;cursor:zoom-out}
 #fcw details[open]>summary::before{inset:0 auto auto calc(min(-20px,380px - 50vw));width:100vw;height:72vh;height:72dvh;background:var(--b) center/contain no-repeat,#0b0a09;transform:none;transition:none}
-#fcw details[open]>summary b{position:static;display:block;max-height:none;background:none;padding:0 0 8px;text-align:left;font:500 clamp(30px,3vw,40px)/1.15 var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;color:#f3ece2}
+#fcw details[open]>summary b{position:static;display:block;background:none;border:0;padding:0 0 8px;text-align:left;font:500 clamp(30px,3vw,40px)/1.15 var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;color:#f3ece2}
 #fcw details[open]>summary::after{content:"Close";position:fixed;top:14px;right:16px;z-index:3;background:#e8cfb1;color:#1b1917;font:600 20px/46px var(--heading-font-font-family,Garamond),Garamond,Georgia,serif;padding:0 18px}
 #fcw details[open]::after{content:"Piece No. " attr(id);display:block;margin-top:8px;color:#b9ada0;font-size:17px}
 #fcw details[open]+details,#fcw details:has(+details[open]){aspect-ratio:1}
