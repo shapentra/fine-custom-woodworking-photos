@@ -283,5 +283,5 @@ html:has(#fcw details[open]){overflow:hidden}body:has(#fcw details[open]) #heade
 #fcw .cats a{background:none;overflow:visible;width:max-content;max-width:100%;margin:0 auto;padding:0}
 #fcw .cats span{position:static;display:block;background:none;padding:14px 18px;font-weight:200!important;font-size:clamp(30px,3.6vw,46px);line-height:1.2;letter-spacing:.02em;color:#2a241f}
 #fcw .cats a:hover span,#fcw .cats a:focus-visible span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
-#fcw .home .ask{text-align:center}
+#fcw:not(:has(section:target,section :target)) .ask{text-align:center}
 #fcw .home{padding-top:20px}
