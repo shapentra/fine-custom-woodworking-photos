@@ -154,11 +154,7 @@
 <details id=257 name=g><summary><b>Bathroom, before and after</b></summary>Bathroom work from one of our renovations.</details>
 <details id=258 name=g><summary><b>White bathroom, after and before</b></summary>Bathroom work from one of our renovations.</details>
 <details id=263 name=g><summary><b>Glass shower</b></summary>Bathroom work from one of our renovations.</details>
-<details id=265 name=g><summary><b>Glass tile</b></summary>Bathroom work from one of our renovations.</details>
-<details id=296 name=g><summary><b>Bathroom floor tile, in progress</b></summary>Bathroom floor tile going in, shown before the job was finished.</details>
-<details id=297 name=g><summary><b>Mosaic shower tile, in progress</b></summary>Mosaic tile going up on a shower wall, shown before the job was finished.</details>
-<details id=298 name=g><summary><b>Tile work, promotional graphic</b></summary>A promotional graphic for our tile work, not an unedited photo of a finished job.</details>
-<details id=299 name=g><summary><b>Marble-look floor tile, in progress</b></summary>Marble-look bathroom floor tile going in, shown before the job was finished.</details>
+<details id=265 name=g><summary><b>Glass tile</b></summary>Bathroom work from one of our renovations.</details><details id=296 name=g><summary><b>Bathroom floor tile, in progress</b></summary>Bathroom floor tile going in, shown before the job was finished.</details><details id=297 name=g><summary><b>Mosaic shower tile, in progress</b></summary>Mosaic tile going up on a shower wall, shown before the job was finished.</details><details id=298 name=g><summary><b>Tile work, promotional graphic</b></summary>A promotional graphic for our tile work, not an unedited photo of a finished job.</details><details id=299 name=g><summary><b>Marble-look floor tile, in progress</b></summary>Marble-look bathroom floor tile going in, shown before the job was finished.</details>
 <details id=239 name=g><summary><b>Lakeside deck</b></summary>Outdoor work at the cottage and the lake.</details>
 <details id=240 name=g><summary><b>Cottage entrance</b></summary>Outdoor work at the cottage and the lake.</details>
 <details id=241 name=g><summary><b>Deck with Adirondack chairs</b></summary>Outdoor work at the cottage and the lake.</details>
