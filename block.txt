@@ -1,5 +1,5 @@
 <link rel=stylesheet href=https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/g8.css><div id=fcw>
-<div class=home id=furniture><div class=trail><a href=/>Home</a><span>/</span>Furniture</div><h1>Furniture</h1><p class=lead>Choose what you are looking for.</p><div class=cats><a href=#tables><i class=c0></i><span>Tables<small>73 photos</small></span></a><a href=#chairs><i class=c1></i><span>Chairs<small>9 photos</small></span></a><a href=#benches><i class=c2></i><span>Benches<small>14 photos</small></span></a><a href=#hutches-and-cabinets><i class=c3></i><span>Hutches and cabinets<small>10 photos</small></span></a><a href=#beds-and-dressers><i class=c4></i><span>Beds and dressers<small>17 photos</small></span></a><a href=#other-furniture><i class=c5></i><span>Other furniture<small>16 photos</small></span></a></div></div>
+<div class=home id=furniture><div class=trail><a href=/>Home</a><span>/</span>Furniture</div><h1>Furniture</h1><p class=lead>Choose what you are looking for.</p><div class=cats><a href=#tables><i class=c0></i><span>Tables<small>72 photos</small></span></a><a href=#chairs><i class=c1></i><span>Chairs<small>9 photos</small></span></a><a href=#benches><i class=c2></i><span>Benches<small>14 photos</small></span></a><a href=#hutches-and-cabinets><i class=c3></i><span>Hutches and cabinets<small>10 photos</small></span></a><a href=#beds-and-dressers><i class=c4></i><span>Beds and dressers<small>17 photos</small></span></a><a href=#other-furniture><i class=c5></i><span>Other furniture<small>16 photos</small></span></a></div></div>
 <section id=tables><div class=trail><a href=/>Home</a><span>/</span><a href=#furniture>Furniture</a><span>/</span>Tables</div><h1>Tables</h1><p class=lead>Every table is built to order. Tap a photo to see it large.</p><div class=grid>
 <details id=22 name=g><summary><b>Oak-tone trestle table</b></summary>Dark glossy top on a farmhouse base with a centre rail.</details>
 <details id=6 name=g><summary><b>Dark trestle table</b></summary>Dark top on two shaped posts joined by a rail.</details>
@@ -68,7 +68,6 @@
 <details id=53 name=g><summary><b>Block-leg table unfinished</b></summary>Thick square legs set flush with the corners, before finishing.</details>
 <details id=57 name=g><summary><b>Dark plank table in the shop</b></summary>Dark planks with bright streaks of natural colour.</details>
 <details id=60 name=g><summary><b>Small dark table</b></summary>A smaller table with a heavily grained, glossy top.</details>
-<details id=64 name=g><summary><b>Glossy framed table</b></summary>Glossy boards set inside a dark frame.</details>
 <details id=65 name=g><summary><b>Long grey-stained table</b></summary>Long grey-stained top with natural legs.</details>
 <details id=76 name=g><summary><b>Dark table, square legs</b></summary>Dark top on tall square legs.</details>
 <details id=97 name=g><summary><b>Warm-stained tabletop</b></summary>Warm brown stain on a framed top.</details>
