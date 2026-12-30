@@ -1,7 +1,6 @@
-<link rel=stylesheet href=https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/g8.css><div id=fcw>
+<link rel=stylesheet href=https://cdn.jsdelivr.net/gh/shapentra/fine-custom-woodworking-photos@main/g8.css><div id=fcw><input id=zm type=checkbox hidden><label id=zl for=zm hidden></label>
 <div class=home id=furniture><div class=trail><a href=/>Home</a><span>/</span>Furniture</div><h1>Furniture</h1><p class=lead>Choose what you are looking for.</p><div class=cats><a href=#tables><i class=c0></i><span>Tables<small>72 photos</small></span></a><a href=#chairs><i class=c1></i><span>Chairs<small>9 photos</small></span></a><a href=#benches><i class=c2></i><span>Benches<small>14 photos</small></span></a><a href=#hutches-and-cabinets><i class=c3></i><span>Hutches and cabinets<small>10 photos</small></span></a><a href=#beds-and-dressers><i class=c4></i><span>Beds and dressers<small>17 photos</small></span></a><a href=#other-furniture><i class=c5></i><span>Other furniture<small>16 photos</small></span></a></div></div>
 <section id=tables><div class=trail><a href=/>Home</a><span>/</span><a href=#furniture>Furniture</a><span>/</span>Tables</div><h1>Tables</h1><p class=lead>Every table is built to order. Tap a photo to see it large.</p><div class=grid>
-<details id=22 name=g><summary><b>Oak-tone trestle table</b></summary>Dark glossy top on a farmhouse base with a centre rail.</details>
 <details id=6 name=g><summary><b>Dark trestle table</b></summary>Dark top on two shaped posts joined by a rail.</details>
 <details id=278 name=g><summary><b>Turned-leg farmhouse table</b></summary>A dark-stained plank top on four heavy turned legs.</details>
 <details id=103 name=g><summary><b>Long live-edge table</b></summary>A long slab with its natural edge, on dark crossed legs.</details>
@@ -30,7 +29,6 @@
 <details id=94 name=g><summary><b>Reclaimed plank tabletop</b></summary>Reclaimed planks inside a light frame.</details>
 <details id=267 name=g><summary><b>Live-edge table with X legs</b></summary>A natural live-edge top on a crossed base, before finishing.</details>
 <details id=290 name=g><summary><b>Extension table with end leaf</b></summary>Long table with a leaf at one end, seen in the shop before finishing.</details>
-<details id=295 name=g><summary><b>Maple tabletop with matched knots</b></summary>Looking down the length of the top. The two centre boards mirror each other, knots and all.</details>
 <details id=47 name=g><summary><b>Dark table white trestle base</b></summary>Dark top on a white shaped trestle base.</details>
 <details id=70 name=g><summary><b>Long trestle table, unfinished</b></summary>Long and slim, on a trestle base with a full-length rail.</details>
 <details id=71 name=g><summary><b>Dark trestle table, framed top</b></summary>Dark framed top on two shaped posts.</details>
@@ -40,9 +38,7 @@
 <details id=95 name=g><summary><b>Long dark trestle table</b></summary>A long dark table on shaped trestle ends.</details>
 <details id=27 name=g><summary><b>Dark pedestal trestle table</b></summary>Two shaped pedestals under a dark plank top.</details>
 <details id=29 name=g><summary><b>Square pedestal table</b></summary>A square top on a single solid pedestal.</details>
-<details id=81 name=g><summary><b>Square pedestal table in the shop</b></summary>A square top of mixed-colour boards on one solid pedestal.</details>
 <details id=10 name=g><summary><b>Turned-leg table</b></summary>Golden top on turned legs, fresh from the shop.</details>
-<details id=9 name=g><summary><b>Turned-leg table</b></summary>Turned legs and a light natural finish.</details>
 <details id=62 name=g><summary><b>Table with add-on leaf</b></summary>A separate leaf fits on the end when you need more room.</details>
 <details id=72 name=g><summary><b>Extension table with leaf</b></summary>An end leaf lifts in to lengthen the table.</details>
 <details id=186 name=g><summary><b>Trunk table</b></summary>A coffee table built to match the room around it.</details>
@@ -55,7 +51,6 @@
 <details id=195 name=g><summary><b>Storage coffee table, open</b></summary>A coffee table built to match the room around it.</details>
 <details id=196 name=g><summary><b>Coffee table, unfinished</b></summary>A coffee table built to match the room around it. Shown before finishing.</details>
 <details id=197 name=g><summary><b>Dark storage coffee table</b></summary>A coffee table built to match the room around it.</details>
-<details id=59 name=g><summary><b>Dark table in dining room</b></summary>Dark glossy table in its new dining room.</details>
 <details id=28 name=g><summary><b>Glossy farmhouse table</b></summary>Glossy rustic top with a black base.</details>
 <details id=55 name=g><summary><b>Weathered plank table</b></summary>Weathered boards in a frame, on dark square legs.</details>
 <details id=68 name=g><summary><b>Golden farmhouse table</b></summary>Golden finish on a sturdy farmhouse base.</details>
@@ -68,7 +63,6 @@
 <details id=53 name=g><summary><b>Block-leg table unfinished</b></summary>Thick square legs set flush with the corners, before finishing.</details>
 <details id=57 name=g><summary><b>Dark plank table in the shop</b></summary>Dark planks with bright streaks of natural colour.</details>
 <details id=60 name=g><summary><b>Small dark table</b></summary>A smaller table with a heavily grained, glossy top.</details>
-<details id=65 name=g><summary><b>Long grey-stained table</b></summary>Long grey-stained top with natural legs.</details>
 <details id=76 name=g><summary><b>Dark table, square legs</b></summary>Dark top on tall square legs.</details>
 <details id=97 name=g><summary><b>Warm-stained tabletop</b></summary>Warm brown stain on a framed top.</details>
 <details id=99 name=g><summary><b>Glossy dark plank table</b></summary>Glossy dark planks on heavy square legs.</details>
@@ -79,7 +73,6 @@
 <details id=110 name=g><summary><b>Chair with striped seat</b></summary>A dining chair made to go with your table, as one chair or a full set.</details>
 <details id=118 name=g><summary><b>Natural slat-back chair</b></summary>A dining chair made to go with your table, as one chair or a full set.</details>
 <details id=119 name=g><summary><b>White slat-back chair</b></summary>A dining chair made to go with your table, as one chair or a full set.</details>
-<details id=120 name=g><summary><b>Dark slat-back chair</b></summary>A dining chair made to go with your table, as one chair or a full set.</details>
 <details id=121 name=g><summary><b>Natural chair, before finishing</b></summary>A dining chair made to go with your table, as one chair or a full set. Shown before finishing.</details>
 <details id=108 name=g><summary><b>Armchair</b></summary>An armchair for the head of the table, with shaped arms.</details>
 <details id=109 name=g><summary><b>Adirondack lounger</b></summary>Outdoor seating with a wide, relaxed back.</details>
