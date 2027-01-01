@@ -1,8 +1,9 @@
 import * as T from 'three';
-import {CAT,WOOD,IN,setup} from './pieces.js';
+import {CAT,WOOD,IN,setup} from './pieces.js?v=2';
 import {loadTex,makeMat} from './wood.js';
 import {findTilt} from './floor.js';
 import {putBack} from './detail.js';
+import {makeLight} from './light.js';
 // Panels move in and out of the page, so keep hold of every named part.
 const part={};document.querySelectorAll('[id]').forEach(e=>part[e.id]=e);const $=i=>part[i],C=$('c'),S=$('s'),clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),norm=a=>Math.atan2(Math.sin(a),Math.cos(a)),cv=(w,h)=>{const q=document.createElement('canvas');q.width=w;q.height=h;return q};
 const ft=n=>{n=Math.round(n);const f=n/12|0,i=n%12;return f?f+' ft'+(i?' '+i+' in':''):i+' in'},by=Object.fromEntries(CAT.map(c=>[c.n,c]));
@@ -11,9 +12,7 @@ let R;try{R=new T.WebGLRenderer({canvas:C,antialias:true,preserveDrawingBuffer:t
 R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
 
 // ---- Scene: the photo behind, furniture on an invisible floor that only catches shadows ----
-const scene=new T.Scene,cam=new T.PerspectiveCamera(60,.75,.05,60),hemi=new T.HemisphereLight(0xffffff,0x6b5a48,1.5);scene.add(hemi);
-const suns=[0,1,2,3].map(i=>{const l=new T.DirectionalLight(0xffffff,.42);l.castShadow=true;l.shadow.mapSize.set(1024,1024);l.shadow.bias=-.0004;l.shadow.normalBias=.012;Object.assign(l.shadow.camera,{left:-3,right:3,top:3,bottom:-3,near:.1,far:14});scene.add(l,l.target);return l});
-const catcher=new T.Mesh(new T.PlaneGeometry(40,40),new T.ShadowMaterial({opacity:.42,depthWrite:false}));catcher.rotation.x=-Math.PI/2;catcher.position.y=.001;catcher.receiveShadow=true;scene.add(catcher);
+const scene=new T.Scene,cam=new T.PerspectiveCamera(60,.75,.05,60);const LT=makeLight(R,scene);
 const grid=new T.GridHelper(19.5072,32,0xffffff,0xffffff);grid.material.transparent=true;grid.material.opacity=.8;grid.position.y=.004;grid.visible=false;scene.add(grid);
 const wm=new T.MeshBasicMaterial({color:0xfff3e2,transparent:true,opacity:.95,depthWrite:false}),ring=new T.Mesh(new T.RingGeometry(.985,1.012,96),wm);ring.rotation.x=-Math.PI/2;ring.position.y=.004;ring.renderOrder=9;ring.visible=false;scene.add(ring);
 
@@ -25,17 +24,18 @@ const floorAt=(x,y)=>{rc.setFromCamera(V(x,y),cam);const o=new T.Vector3;return 
 const obj=()=>items.find(i=>i.id==sel);
 const rad=it=>Math.hypot(it.g.userData.w,it.g.userData.d)/2*IN+.08;
 const knobAt=it=>{const a=it.ry,r=rad(it),p=new T.Vector3(it.x+Math.cos(a)*r,0,it.z-Math.sin(a)*r).project(cam);return[(p.x+1)/2,(1-p.y)/2]};
-let raf=0;const draw=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;render()})};
-function render(clean){if(!room)return;setCam();for(const i of items){i.g.position.set(i.x,0,i.z);i.g.rotation.y=i.ry;i.g.visible=mode!='erase'}
-  const it=obj(),on=!!it&&mode=='place'&&!clean;grid.visible=mode=='floor'&&!clean;catcher.visible=mode!='erase';ring.visible=on;if(on){ring.position.x=it.x;ring.position.z=it.z;ring.scale.setScalar(rad(it))}
-  const c=new T.Vector3;items.forEach(i=>c.add(new T.Vector3(i.x,0,i.z)));if(items.length)c.divideScalar(items.length);suns.forEach((l,i)=>{l.target.position.copy(c);l.position.copy(c).add(new T.Vector3(lx*(1.6+(i&1)*.5),4,(i>>1)*.9-.2));l.target.updateMatrixWorld()});
-  R.render(scene,cam);const K=$('kn');K.hidden=!on;if(on){const k=knobAt(it);K.style.left=clamp(k[0],.07,.93)*100+'%';K.style.top=clamp(k[1],.06,.94)*100+'%'}
+let raf=0,kk=0,idle=0;const DEEP=48;
+// Draw once straight away, then keep adding soft light while nothing moves.
+const draw=()=>{kk=0;if(!raf)raf=requestAnimationFrame(tick)};
+function tick(){raf=0;if(!room)return;const a=performance.now();render(false,kk);kk++;if(kk<DEEP&&items.length&&mode!='erase'){idle=performance.now()-a;raf=requestAnimationFrame(tick)}}
+function render(clean,k=0){if(!room)return;setCam();for(const i of items){i.g.position.set(i.x,0,i.z);i.g.rotation.y=i.ry;i.g.visible=mode!='erase'}
+  const it=obj(),on=!!it&&mode=='place'&&!clean;grid.visible=mode=='floor'&&!clean;LT.floor.visible=mode!='erase'&&items.length>0;ring.visible=on;if(on){ring.position.x=it.x;ring.position.z=it.z;ring.scale.setScalar(rad(it))}
+  const c=new T.Vector3;items.forEach(i=>c.add(new T.Vector3(i.x,0,i.z)));if(items.length)c.divideScalar(items.length);c.y=.3;
+  if(clean)for(let q=0;q<DEEP;q++)LT.pass(cam,c,q,room.width,room.height);else LT.pass(cam,c,k,room.width,room.height);LT.show();const K=$('kn');K.hidden=!on;if(on){const k=knobAt(it);K.style.left=clamp(k[0],.07,.93)*100+'%';K.style.top=clamp(k[1],.06,.94)*100+'%'}
   const o=$('o'),x=o.getContext('2d');x.clearRect(0,0,o.width,o.height);if(mode=='erase'&&mk){x.globalAlpha=.5;x.drawImage(mk,0,0);x.globalAlpha=1}}
 
 // Light the furniture with the room itself: a soft copy of the photo is wrapped around it.
-let env=null;function light(){const q=cv(512,256),x=q.getContext('2d');x.filter='blur(5px)';x.drawImage(room,-8,-8,272,272);x.save();x.translate(512,0);x.scale(-1,1);x.drawImage(room,-8,-8,272,272);x.restore();x.filter='none';
-  const t=new T.CanvasTexture(q);t.mapping=T.EquirectangularReflectionMapping;t.colorSpace=T.SRGBColorSpace;const P=new T.PMREMGenerator(R);if(env)env.dispose();env=P.fromEquirectangular(t);scene.environment=env.texture;P.dispose();t.dispose();
-  const s=cv(16,16),k=s.getContext('2d',{willReadFrequently:true});k.drawImage(room,0,0,16,16);const d=k.getImageData(0,0,16,16).data;let r=0,g=0,b=0,l=0,rt=0;for(let i=0;i<256;i++){r+=d[i*4];g+=d[i*4+1];b+=d[i*4+2];if(i<160){const v=d[i*4]+d[i*4+1]+d[i*4+2];if(i%16<8)l+=v;else rt+=v}}const m=(r+g+b)/3,br=clamp(m/256/135,.7,1.25),tn=new T.Color(1+(r/m-1)*.35,1+(g/m-1)*.35,1+(b/m-1)*.35);lx=l>=rt?-1:1;hemi.color.copy(tn);hemi.intensity=.75*br;suns.forEach(u=>{u.color.copy(tn);u.intensity=.5*br});scene.environmentIntensity=.8}
+function light(){setCam();LT.read(room,cam,scene.background)}
 function showRoom(){const t=new T.CanvasTexture(room);t.colorSpace=T.SRGBColorSpace;scene.background?.dispose?.();scene.background=t;R.setPixelRatio(1);R.setSize(room.width,room.height,false);$('o').width=room.width;$('o').height=room.height;mk=cv(room.width,room.height);light();draw()}
 
 // ---- Undo ----
@@ -48,7 +48,7 @@ $('undo').onclick=()=>{if(busy||!past.length)return;const p=past.pop();$('undo')
 function make(i){const c=by[i.n];setup(makeMat(c,i.wood==null?null:WOOD[i.wood][1]),prof);const g=c.f(i.len||c.L);g.add(contact(g.userData));g.traverse(m=>m.userData.id=i.id);scene.add(g);return g}
 // The soft dark patch where a piece meets the floor.
 function contact(u){const q=5,m=14,W=u.w+2*m,D=u.d+2*m,k=cv(W*q,D*q),x=k.getContext('2d');const pad=(X,Z,w,d,b,a)=>{x.save();x.filter=`blur(${b*q}px)`;if(x.filter==='none'||!x.filter){for(let i=6;i;i--){x.fillStyle=`rgba(20,12,6,${a/6})`;const e=b*i/4;x.fillRect((W/2+X-w/2-e)*q,(D/2+Z-d/2-e)*q,(w+2*e)*q,(d+2*e)*q)}}else{x.fillStyle=`rgba(20,12,6,${a})`;x.fillRect((W/2+X-w/2)*q,(D/2+Z-d/2)*q,w*q,d*q)}x.restore()};
-  pad(0,0,u.w*.86,u.d*.8,5,.3);for(const f of u.feet){pad(f[0],f[1],f[2]+1.5,f[3]+1.5,1.6,.62);pad(f[0],f[1],f[2],f[3],.5,.5)}
+  for(const f of u.feet){pad(f[0],f[1],f[2]+1.5,f[3]+1.5,1.3,.42);pad(f[0],f[1],f[2],f[3],.5,.5)}
   const t=new T.CanvasTexture(k),M=new T.Mesh(new T.PlaneGeometry(W*IN,D*IN),new T.MeshBasicMaterial({map:t,transparent:true,depthWrite:false}));M.rotation.x=-Math.PI/2;M.position.y=.002;M.renderOrder=-1;return M}
 const kill=g=>{scene.remove(g);g.traverse(m=>m.geometry?.dispose())};
 const redo=it=>{kill(it.g);it.g=make(it)};
@@ -87,7 +87,7 @@ function fill(){const it=obj(),c=it&&by[it.n],row=(...n)=>{const d=document.crea
   if(tray=='wood')return row(sw('As built',()=>stain(null),it.wood==null,'#'+(c.top||c.base).c.getHexString()),...WOOD.map((q,k)=>sw(q[0],()=>stain(k),it.wood==k,'#'+q[1].c.getHexString()))).map(d=>(d.classList.add('wood'),d));
   if(tray=='len'){const o=document.createElement('output');o.textContent=ft(it.len);const m=sw('−',()=>long(-6)),p=sw('+',()=>long(6));m.ariaLabel='Shorter';p.ariaLabel='Longer';m.id='lm';p.id='lp';m.disabled=it.len<=(c.k=='table'?42:30);p.disabled=it.len>=144;const d=document.createElement('div');d.className='len';d.append(m,o,p);return[d]}
   return row(...CAT.filter(q=>q.k==(it?c.k:kind)).map(card))}
-function go(m){if(busy)return;mode=m;if(m!='place'){zm=1;tx=ty=0;view()}hint(m=='erase'?'Draw around the old furniture':'');sync()}
+function go(m){if(busy||!room)return;mode=m;if(m!='place'){zm=1;tx=ty=0;view()}hint(m=='erase'?'Draw around the old furniture':'');sync()}
 $('m-photo').onclick=()=>go(mode=='photo'||mode=='floor'?'place':'photo');$('m-erase').onclick=()=>go(mode=='erase'?'place':'erase');$('m-add').onclick=()=>{if(busy)return;mode='place';sel=null;hint('');sync()};$('ed').onclick=()=>go('place');
 let ht=0;function hint(t,ms){clearTimeout(ht);$('hint').textContent=t;$('hint').hidden=!t;if(ms)ht=setTimeout(()=>$('hint').hidden=true,ms)}
 function stain(k){const it=obj();if(!it)return;snap();it.wood=k;redo(it);sync()}
@@ -103,8 +103,8 @@ async function lens(file){try{const b=new DataView(await file.slice(0,262144).ar
 const load=src=>new Promise((y,n)=>{const i=new Image;i.onload=()=>y(i);i.onerror=n;i.src=src});
 function setRoom(im,mm){const w=im.naturalWidth,h=im.naturalHeight,s=Math.min(1,1600/Math.max(w,h));if(room)snap();room=cv(Math.round(w*s),Math.round(h*s));room.getContext('2d').drawImage(im,0,0,room.width,room.height);fmm=mm||26;const t=findTilt(room,f());window.__tilt=t;pitch=t?clamp(t.p,0,45):(w>h?14:20);roll=t?t.r:0;eye=58;zm=1;tx=ty=0;showRoom();setCam();
   let k=0;for(const i of items)if(!i.of){const p=back(spot(k++),rad(i)+(items.some(q=>q.of==i.id)?.45:0));shift(i,p.x,p.z,i.ry)}view();sync()}
-$('file').onchange=async e=>{const q=e.target.files[0];e.target.value='';if(!q||busy)return;const u=URL.createObjectURL(q);try{const mm=await lens(q);setRoom(await load(u),mm);go('erase')}catch{tip('That photo could not be opened. Please try a JPG or PNG.')}URL.revokeObjectURL(u)};
-const ours=async n=>{if(busy)return;setRoom(await load('empty'+n+'.jpg'));go('place')};
+$('file').onchange=async e=>{const q=e.target.files[0];e.target.value='';if(!q||busy)return;const u=URL.createObjectURL(q);try{const mm=await lens(q);begin(await load(u),mm)}catch{tip('That photo could not be opened. Please try a JPG or PNG.')}URL.revokeObjectURL(u)};
+const ours=async n=>{if(busy)return;begin(await load('empty'+n+'.jpg'))};
 
 // ---- Touch: drag moves, the handle or a twist turns, tapping off a piece lets you zoom ----
 let zm=1,tx=0,ty=0,pz=null,act='',grab=null,tw=null,moved=false,lt=0,rubbing=null;const pts=new Map,cp=new Map;
@@ -129,7 +129,7 @@ S.onpointerup=S.onpointercancel=e=>{if(rubbing?.id==e.pointerId)rubbing=null;pts
 const tally=()=>{const m=new Map;for(const i of items){const c=by[i.n],k=[i.n,i.len,i.wood].join();if(!m.has(k))m.set(k,{q:0,c,i});m.get(k).q++}return[...m.values()].map(({q,c,i})=>[(q>1?q+' x ':'')+'No. '+c.n+' '+c.name+(i.wood==null?'':', '+WOOD[i.wood][0].toLowerCase()),c.L?ft(i.len):''])};
 const words=()=>{const g=i=>$('q-'+i).value.trim();return['Hi Jonathan,','','I would like a quote for:',...tally().map(t=>'- '+t[0]+(t[1]?', about '+t[1]+' long':'')),'','Notes: '+g('note'),'Name: '+g('name'),'Phone or email: '+g('reach'),'Town: '+g('town'),'','(Please attach your saved picture.)'].join('\n')};
 function quote(){const t=tally();$('ql').replaceChildren(...(t.length?t:[['No pieces in the room yet.','']]).map(q=>{const l=document.createElement('li');for(const w of q){const a=document.createElement('span');a.textContent=w;l.append(a)}return l}));$('mail').href='mailto:finecustomwoodworking76@gmail.com?subject='+encodeURIComponent('Quote request')+'&body='+encodeURIComponent(words())}
-$('m-quote').onclick=()=>{if(busy)return;if(mode!='place')go('place');render(true);$('qi').src=C.toDataURL('image/jpeg',.85);render();$('qd').showModal()};$('qx').onclick=()=>$('qd').close();
+$('m-quote').onclick=()=>{if(busy||!room)return;if(mode!='place')go('place');render(true);$('qi').src=C.toDataURL('image/jpeg',.85);render();$('qd').showModal()};$('qx').onclick=()=>$('qd').close();
 $('sv').onclick=()=>{render(true);C.toBlob(async b=>{render();const f=new File([b],'My room.jpg',{type:'image/jpeg'});if(navigator.canShare?.({files:[f]})&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({files:[f]});return}catch(e){if(e.name=='AbortError')return}}const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000)},'image/jpeg',.92)};for(const i of['name','reach','town','note'])$('q-'+i).oninput=quote;
 $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(words());$('qs').textContent='Copied. Paste it into an email or text.'}catch{$('qs').textContent='Copying was blocked here. Please use the email button.'}};
 // ---- Eraser: runs on this device, no photo is sent anywhere ----
@@ -163,9 +163,13 @@ if(cw/N>1.1){const hq=cv(room.width,room.height),hc=hq.getContext('2d',{willRead
 sent=inp;worker();if(!wk)return;wk.postMessage(inp);if(wk.go)say('Erasing. This can take up to a minute on a phone.');wk.go=1};
 
 
-// ---- Start ----
-const prof=await(await fetch('prof.json')).json();await loadTex('./');shoot();setRoom(await load('empty1.jpg'));
-{const p=floorAt(.5,.62)||spot(0),t=put('278',{x:p.x,z:p.z,ry:.5});const on=(n,X,Z,a)=>put(n,{x:t.x+X*Math.cos(t.ry)+Z*Math.sin(t.ry),z:t.z-X*Math.sin(t.ry)+Z*Math.cos(t.ry),ry:t.ry+a,of:t.id});on('138',0,.72,0);on('118',-.34,-.62,0);on('118',.34,-.62,0);on('118',1.06,0,-Math.PI/2);sel=t.id;
-// A link such as room/#13 opens with that piece in the room.
-const open=()=>{const c=by[location.hash.slice(1)];if(!c||busy)return;mode='place';if(c.k=='table'&&items.includes(t)){t.n=c.n;t.len=start(c)??0;t.wood=null;resize(t);sel=t.id}else{items.forEach(i=>kill(i.g));items=[];const p=back(floorAt(.5,.66)||spot(0),(c.L||30)*IN/2);sel=put(c.n,{x:p.x,z:p.z,ry:c.k=='chair'?-.5:.35}).id}shown='';sync()};open();addEventListener('hashchange',open)}past=[];$('undo').disabled=true;say('');go('place');hint('Drag to move. Round handle turns it.',6000);
+// ---- Start: nothing in the room until the customer adds a photo ----
+const want=()=>by[location.hash.slice(1)];
+// First photo: show it clean, with only the piece they came from, if any.
+function begin(im,mm){const first=!room;setRoom(im,mm);if(first){document.body.classList.remove('st');$('st').hidden=true;const c=want();if(c)bring(c);past=[];$('undo').disabled=true}go('place');hint(items.length?'Drag to move. Round handle turns it. Old furniture in the way? Tap Erase.':'Pick a piece below. Old furniture in the way? Tap Erase first.',9000)}
+const bring=c=>{const p=back(floorAt(.5,.66)||spot(0),(c.L||30)*IN/2);kind=c.k;sel=put(c.n,{x:p.x,z:p.z,ry:c.k=='chair'?-.5:.35}).id};
+const tell=()=>{const c=want();$('sw').textContent=c?'No. '+c.n+', '+c.name+', will be placed in it.':'Then place our furniture in it.'};
+$('sr').onclick=async()=>{if(!busy&&!room){$('sr').disabled=true;await ours(1)}};
+addEventListener('hashchange',()=>{const c=want();tell();if(!c||busy||!room)return;snap();mode='place';items.forEach(i=>kill(i.g));items=[];bring(c);shown='';sync()});
+const prof=await(await fetch('prof.json')).json();await loadTex('./');shoot();tell();say('');$('sb').append($('pick'));$('st').hidden=false;
 const hot=window.claude?.hot,F=['name','reach','town','note'];hot?.snapshot?.(()=>F.map(i=>$('q-'+i).value));const refill=d=>{if(Array.isArray(d))F.forEach((i,n)=>$('q-'+i).value=d[n]||'')};hot?.ready?hot.ready(refill):refill(hot?.data);window.__ok=1;
