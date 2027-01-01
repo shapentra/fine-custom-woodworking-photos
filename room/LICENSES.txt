@@ -1,0 +1,6 @@
+Software used by this page
+three.js (MIT, threejs.org)
+ONNX Runtime Web (MIT, Microsoft)
+LaMa image inpainting model (Apache License 2.0, Samsung AI Lab), converted to ONNX and reduced in size
+Fine Sans lettering: see fine-sans-LICENSE.txt in the photos branch of this repository
+Furniture, photos and wood pictures: copyright Fine Custom Woodworking

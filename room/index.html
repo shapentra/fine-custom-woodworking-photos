@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>See it in your room | Fine Custom Woodworking</title><meta name="claude:search" content="A 3D room planner for Fine Custom Woodworking. Add a photo of a room, erase the old furniture, place handmade tables, chairs and benches, turn them all the way around, choose a length and wood colour, then ask for a quote. A large picture on a warm tan page with a few plain words under it.">
+<meta name="description" content="Place Fine Custom Woodworking furniture in a photo of your own room, turn it any way you like, then ask for a quote.">
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+<style>
+@font-face{font-family:F;src:url(fine-sans.woff2);font-weight:200 900;font-display:swap}
+:root{color-scheme:light}*{box-sizing:border-box;margin:0;min-width:0}[hidden]{display:none!important}
+body{font:300 17px/1.45 F,Arial,sans-serif;letter-spacing:.012em;color:#222;background:#e9ceb0;overflow-x:clip}a{color:inherit}
+h1{font-weight:200;font-size:clamp(18px,5.7vw,25px);line-height:1.2;white-space:nowrap}h2{font-weight:250;font-size:24px}
+button,.btn{font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:disabled{opacity:.35;cursor:default}.go{background:#d6b48c;padding:0 22px;min-height:48px}.go:hover{background:#cda67a}.u{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,.btn:focus-within{outline:3px solid #7a4a1c;outline-offset:3px}
+[aria-pressed=true]{font-weight:500;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.b{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center}.bad{color:#7d1a0e}.f{position:absolute;opacity:0;width:1px;height:1px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+body{min-height:100dvh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 16px 10px;width:100%;max-width:1100px;margin:0 auto}header a{font-size:clamp(13px,3.8vw,15px);white-space:nowrap}
+#s{position:relative;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;margin:0 auto;width:fit-content;max-width:100%;overflow:hidden;line-height:0;cursor:grab}
+#v{position:relative;transform-origin:0 0}#c{display:block;max-width:100vw;max-height:calc(100dvh - 266px);width:auto!important;height:auto!important}#o{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#kn{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff3e2;border:2px solid #7a4a1c;display:grid;place-items:center;pointer-events:none;transform:scale(var(--k,1))}#kn svg{width:26px}
+.ow{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#2a241fa8;color:#fff;font-size:19px;line-height:1.4;text-align:center;padding:24px}
+#wh{position:absolute;right:8px;top:8px;background:#fff3e2;padding:0 14px;line-height:1}
+#hint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:#fff3e2ee;padding:9px 16px;line-height:1.3;font-size:16px;width:max-content;max-width:92%;text-align:center;pointer-events:none}
+#ctx{display:flex;justify-content:center;gap:0 24px;padding:4px 12px 0;min-height:48px}
+#tray{width:100%;max-width:860px;margin:0 auto;padding:2px 16px 6px;min-height:112px;display:grid;align-content:center;gap:4px}
+.row{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;margin:0 -16px;padding:2px 16px}.row::before,.row::after{content:"";margin:auto}
+.row button{flex:none;flex-direction:column;gap:0;font-size:15px;line-height:1.2;width:104px;padding:2px 0 5px;scroll-snap-align:center}.row img{width:100%;aspect-ratio:1.36;object-fit:contain;display:block}.row .on{background:#f3ddc2}
+.wood button{width:66px;gap:7px;padding:6px 0}.wood i{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 1px #7a4a1c55}.wood [aria-pressed=true] i{box-shadow:0 0 0 3px #e9ceb0,0 0 0 5px #7a4a1c}
+.len{display:flex;justify-content:center;align-items:center;gap:20px}.len button{width:60px;height:60px;font-size:36px;font-weight:200}.len output{font-size:24px;min-width:110px;text-align:center}
+.r{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;min-height:40px}input[type=range]{width:100%;height:36px;accent-color:#7a4a1c;margin:0}#tray p{font-size:16px;text-align:center}#tray .b{justify-content:center;text-align:center}#er{display:grid;gap:4px}
+#main{display:flex;justify-content:space-around;width:100%;max-width:620px;margin:0 auto;padding:2px 8px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #7a4a1c40}#main button{padding:0 6px;min-height:50px}
+@media(min-width:900px){header{padding-top:16px}h1{font-size:32px}#c{max-height:calc(100dvh - 282px)}.row button{width:118px}}
+</style>
+<header><h1>See it in your room</h1><a href="https://www.finecustomwoodworking.ca/">Fine Custom Woodworking</a></header>
+<div id="s"><div id="v"><canvas id="c" width="960" height="1295" aria-label="Your room with the furniture in it"></canvas><canvas id="o"></canvas><div id="kn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#2a241f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 0 1 13-5.1L20 9.5M20 4.5v5h-5M19.5 12a7.5 7.5 0 0 1-13 5.1L4 14.5M4 19.5v-5h5"/></svg></div></div><button id="wh" hidden>Whole picture</button><div id="hint" role="status" hidden></div><div class="ow" id="ow" role="status">Loading the furniture</div></div>
+<div id="ctx" role="group" aria-label="Change this piece"></div>
+<div id="tray"></div>
+<div id="main"><button id="m-photo">Photo</button><button id="m-erase">Erase</button><button id="m-add">Add</button><button id="undo" disabled>Undo</button><button id="m-quote">Quote</button></div>
+<div hidden><label class="btn go" id="pick"><input class="f" type="file" accept="image/*" id="file">Use my photo</label>
+<div id="er"><div class="b"><button class="go" id="go">Erase it</button><button id="cl">Start over</button><button id="ed">Done</button></div><label class="r">Brush<input id="bz" type="range" min="2" max="16" value="7"></label><p class="bad" id="e2" role="alert" hidden></p><p style="text-align:center">First time downloads about 65 MB</p></div></div>
+<style>dialog{border:0;background:#e9ceb0;color:#222;padding:18px;width:min(94vw,560px);max-height:92dvh;margin:auto}dialog::backdrop{background:#2a241fb0}dialog img{display:block;max-width:100%;max-height:44vh;margin:10px auto}dialog .pn{display:grid;gap:10px}
+label.t{display:grid;gap:3px}input.i{font:inherit;color:inherit;background:#f3ddc2;border:0;border-bottom:1px solid #7a4a1c;padding:9px 12px;width:100%;min-height:46px;border-radius:0}
+#ql{list-style:none;padding:0;display:grid;gap:5px}#ql li{display:flex;justify-content:space-between;gap:14px}#ql span+span{flex:none}</style>
+<dialog id="qd"><div class="pn"><div class="b" style="justify-content:space-between"><h2>Ask for a quote</h2><button id="qx" class="u">Close</button></div><img id="qi" alt="Your room with the furniture in it" style="margin:0 auto"><div class="b"><button id="sv" class="u">Save the picture</button></div><p>Save it, then attach it to your email.</p><ul id="ql"></ul><label class="t">Your name<input class="i" id="q-name" autocomplete="name"></label><label class="t">Phone or email<input class="i" id="q-reach"></label><label class="t">Town<input class="i" id="q-town"></label><label class="t">Anything else<input class="i" id="q-note"></label><div class="b"><a class="btn go" id="mail" href="#" style="text-decoration:none">Email for a quote</a><a class="btn u" href="tel:+16138484179">Call 613-848-4179</a><button id="cp" class="u">Copy my request</button></div><p id="qs" role="status"></p><p>Emails go to finecustomwoodworking76@gmail.com. Sizes and colours are approximate. Every piece is built to order by Fine Custom Woodworking.</p></div></dialog>
+<script>{const sorry=()=>{if(window.__ok)return;const o=document.getElementById("ow");o.hidden=false;o.textContent="This could not open here. Please try another browser, or call 613-848-4179."};addEventListener("error",e=>{if(!window.__ok)sorry()},true);addEventListener("unhandledrejection",sorry);setTimeout(sorry,60000)}</script><script type="module" src="app.js?v=1"></script></body></html>

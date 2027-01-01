@@ -1,0 +1,14 @@
+// Wood and fabric. Every wood picture is a real top Jon built, flattened from his photos:
+// gpine = the pine top in photo 269, gmaple and maple = No. 267, spalt = No. 284, mixed = No. 280.
+// gpine and gmaple have the colour taken out so they can be stained any colour.
+import * as T from 'three';
+const TX={};
+// s: inches the picture covers. rows: where each real board lies in it, so a seam never runs through a leg.
+const INFO={gpine:{s:[70,24],rows:[[.64,.985],[.28,.565],[.02,.14]]},gmaple:{s:[62,32],rows:[[.76,.99],[.51,.75],[.26,.5],[.02,.25]]},maple:{s:[62,32],rows:[[.76,.99],[.51,.75],[.26,.5],[.02,.25]]},spalt:{s:[46,13],rows:[[.06,.95]]},mixed:{s:[50,40],rows:[[.02,.98]]},137:{s:[58,18]},140:{s:[62,7]},'140f':{},fab:{s:[7,7]}};
+export async function loadTex(base='./'){const l=new T.TextureLoader;await Promise.all(['gpine','gmaple','maple','spalt','137','140','140f'].map(async k=>{const t=await l.loadAsync(base+'tex/'+k+'.jpg');t.colorSpace=T.SRGBColorSpace;t.wrapS=t.wrapT=T.MirroredRepeatWrapping;t.anisotropy=8;TX[k]=t}));
+  const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),d=x.createImageData(256,256);let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647,th=[...Array(512)].map(()=>r()*70);for(let i=0;i<65536;i++){const X=i%256,Y=i>>8,o=((X>>2)+(Y>>2))&1,v=110+(o?th[X>>2]:th[256+(Y>>2)])+r()*45+((o?X:Y)&3?8:-26);d.data.set([v,v,v,255],i*4)}x.putImageData(d,0,0);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=8;TX.fab=t}
+// Gives a maker for one piece; a stain replaces its wood but never its fabric or metal.
+export const makeMat=(c,stain)=>{const ms={};return(part,j=0)=>{const key=part+j;if(ms[key])return ms[key];if(part=='metal')return ms[key]=new T.MeshStandardMaterial({color:0x9a958c,roughness:.35,metalness:.7});let d=c[part]||c.base;if(stain&&!c.own&&part!='pad'&&part!='dark')d=stain;const gl=d.gl||0,
+  m=new T.MeshPhysicalMaterial({map:TX[d.t],roughness:d.ro,color:d.c.clone().multiplyScalar((1+j)*(d==stain&&part=='base'?.9:1)),clearcoat:gl,clearcoatRoughness:.13});if(part!='front'){m.bumpMap=TX[d.t];m.bumpScale=d.t=='fab'?2.5:d.t=='gpine'?1.1:.35}// Stain behaves like the real thing: the soft wood takes the light colour, the grain and knots go dark.
+  if(d.lo){const hi=m.color.clone(),lo=d.lo.clone().multiplyScalar(1+j);m.color.set(0xffffff);m.onBeforeCompile=q=>{q.uniforms.hi={value:hi};q.uniforms.lo={value:lo};q.fragmentShader='uniform vec3 hi;uniform vec3 lo;\n'+q.fragmentShader.replace('#include <map_fragment>','float gr=texture2D(map,vMapUv).r;diffuseColor.rgb*=mix(lo,hi,clamp((gr-'+(d.t=='gmaple'?'.27)/.3':'.17)/.47')+',0.,1.3));')};m.customProgramCacheKey=()=>'stain'+d.t}
+  const f=INFO[d.t]||{};m.userData.s=f.s;m.userData.rows=f.rows;return ms[key]=m}};
